@@ -1,0 +1,8 @@
+﻿diagnostic,value,detail
+Target coefficient,0.03638443460224259,SE=0.012063; p=0.002628; q=0.277051
+Coefficient rank,18.0,among 680 triplets
+t-statistic rank,2.0,among 680 triplets
+Empirical p vs all alternatives,0.026470588235294117,one-sided coefficient benchmark
+Empirical p vs disjoint alternatives,0.0027397260273972603,"triplets exclude SDGs 7, 8, and 9"
+Target observations,1098.0,139 countries
+Alternative sample-size range,1012.0,maximum=1098

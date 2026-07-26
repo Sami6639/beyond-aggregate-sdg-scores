@@ -1,0 +1,14 @@
+﻿Variable,N,Mean,SD,Minimum,Median,Maximum
+Life satisfaction,1185,5.527,1.137,1.281,5.594,7.889
+Reconstructed SDG index,1185,70.208,10.274,39.042,71.467,88.513
+SDG portfolio balance,1185,0.732,0.121,0.191,0.765,0.889
+Human well-being portfolio,1185,69.503,16.902,17.081,72.399,93.216
+Productive capacity portfolio,1185,60.275,17.643,12.669,59.426,94.9
+Ecological portfolio,1185,77.405,8.331,38.389,79.824,88.871
+Institutional–social portfolio,1185,69.857,12.252,37.517,70.535,93.281
+Log GDP per capita,1171,9.468,1.154,5.527,9.564,11.676
+Social support,1183,0.807,0.125,0.228,0.838,0.987
+Healthy life expectancy,1185,64.369,6.108,42.25,65.775,74.6
+Freedom to make life choices,1171,0.783,0.122,0.228,0.801,0.985
+Generosity,1167,0.002,0.158,-0.34,-0.016,0.692
+Perceived corruption,1119,0.731,0.184,0.047,0.789,0.969

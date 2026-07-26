@@ -1,0 +1,51 @@
+indicator_id,section,area
+1,regulatoryAuthority,Separate telecom/ICT regulator
+2,regulatoryAuthority,Autonomy in decision making
+3,regulatoryAuthority,Accountability
+4,regulatoryAuthority,Percentage of diversified funding
+5,regulatoryAuthority,Public consultations mandatory before decisions
+6,regulatoryAuthority,Enforcement power
+7,regulatoryAuthority,Sanctions or penalties imposed by regulator
+8,regulatoryAuthority,Dispute resolution mechanism
+9,regulatoryAuthority,Appeals to decisions
+10,regulatoryAuthority,Existence of Competition authority
+11,regulatoryMandate,Traditional mandate: entity in charge of quality of service obligations measures and service quality monitoring
+12,regulatoryMandate,Traditional mandate: entity in charge of licensing
+13,regulatoryMandate,Traditional mandate: entity in charge of interconnection rates and price regulation
+14,regulatoryMandate,Spectrum: Entity in charge of radio frequency allocation and assignment
+15,regulatoryMandate,Entity in charge of Spectrum Monitoring and Enforcement
+16,regulatoryMandate,Entity in charge of universal service/access
+17,regulatoryMandate,New mandate: entity in charge of broadcasting (radio and TV transmission)
+18,regulatoryMandate,New mandate: entity in charge of broadcasting content
+19,regulatoryMandate,New mandate: entity in charge of Internet content 
+20,regulatoryMandate,New mandate: entity in charge of IT
+21,regulatoryMandate,"Consumer issues: entity responsible for comparative tariff information, consumer education and handling consumer complaints"
+22,regulatoryRegime,Types of licences provided 
+23,regulatoryRegime,License exempt
+24,regulatoryRegime,Operators required to publish Reference Interconnection Offer (RIO)
+25,regulatoryRegime,Interconnection prices made public
+26,regulatoryRegime,Quality of service monitoring required
+27,regulatoryRegime,Infrastructure sharing for mobile operators permitted
+28,regulatoryRegime,Infrastructure sharing mandated
+29,regulatoryRegime,Co-location/site sharing mandated
+30,regulatoryRegime,Unbundled access to the local loop required
+31,regulatoryRegime,Secondary trading allowed
+32,regulatoryRegime,Band migration allowed
+33,regulatoryRegime,Number portability available to consumers and required from fixed-line operators
+34,regulatoryRegime,Number portability available to consumers and required from mobile operators
+35,regulatoryRegime,Individual users allowed to use VoIP
+36,regulatoryRegime,National plan that involves broadband
+37,competitionFramework,Level of competition in local and long distance (domestic and international) fixed line services
+38,competitionFramework,"Level of competition in IMT (3G, 4G, etc.) services"
+39,competitionFramework,"Level of competition in cable modem, DSL, fixed wireless broadband"
+40,competitionFramework,Level of competition in leased lines
+41,competitionFramework,Level of competition in International Gateways
+42,competitionFramework,Status of the main fixed line operator
+43,competitionFramework,Legal concept of dominance or SMP
+44,competitionFramework,Criteria used in determining dominance or SMP
+45,competitionFramework,Foreign participation/ownership in facilities-based operators
+46,competitionFramework,Foreign participation/ownership in spectrum-based operators
+47,competitionFramework,Foreign participation/ownership in local service operators/long-distance service operators
+48,competitionFramework,Foreign participation/ownership in international service operators
+49,competitionFramework,Foreign participation/ownership in Internet Service Providers (ISPs)
+50,competitionFramework,Foreign participation/ownership in value-added service providers

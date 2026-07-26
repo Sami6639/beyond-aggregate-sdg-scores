@@ -1,0 +1,3 @@
+outcome,controls,observations,countries,treated_countries,cohorts,pretrend_wald_statistic,pretrend_p_value,average_post_effect,average_post_std_error,average_post_p_value,within_r2,indicator_id,policy_name,specification
+goal9_score_stable,none,268,25,14,4,2.1166286424521012,0.5485560080234797,-0.37169846669053835,1.0803623610585238,0.7312126526432872,-0.008621149098547276,36,National plan involving broadband,sdg_mechanism_stacked_event_study
+productive_capacity_portfolio,none,268,25,14,4,6.337564190277855,0.0962934670307003,0.8213808379292827,0.6586894549919967,0.21402940684643396,0.14759171670400517,36,National plan involving broadband,sdg_mechanism_stacked_event_study

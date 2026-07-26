@@ -1,0 +1,8 @@
+﻿Check,Passed,Detail
+Main productive capacity coefficient is positive,True,Coefficient = 0.0364
+Main coefficient is significant at 5%,True,p-value = 0.0026
+2015–2025 validation is positive and significant,True,Coefficient = 0.0654; p-value = 0.0000
+One-year lag is positive and significant,True,Coefficient = 0.0329; p-value = 0.0038
+Lead placebo is insignificant,False,p-value = 0.0020; significant lead requires cautious causal language
+Country-trend estimate remains significant,False,Coefficient = 0.0008; p-value = 0.9657
+Culture moderation survives FDR correction,False,FDR-significant culture dimensions = 0

@@ -1,0 +1,11 @@
+Data availability: The processed country-year datasets, variable definitions,
+analysis code, executed notebooks, machine-readable versions of the reported
+tables, and source files for the figures are available at
+https://github.com/Sami6639/beyond-aggregate-sdg-scores. The repository also
+provides software requirements, file-integrity information, and an output
+crosswalk linking each reported table and figure to its generating data and
+code. Raw data obtained from the Sustainable Development Report, World
+Happiness Report, World Bank, and International Telecommunication Union remain
+subject to their respective terms of use; where redistribution is restricted,
+the repository provides source information and the scripts required to
+reconstruct the analytical datasets.

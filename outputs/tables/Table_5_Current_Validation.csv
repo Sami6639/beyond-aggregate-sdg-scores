@@ -1,0 +1,25 @@
+﻿Model,Variable,Formatted estimate,p-value,Observations,Countries,R²,Estimator
+V1_EconTech,economic_technology_portfolio_stable,"0.0654***
+(0.0158)",3.713859129250707e-05,1561,153,0.0752594095514962,TWFE_entity_clustered
+V2_Total_SDG,sdg_index_stable,"0.0766***
+(0.0289)",0.0081409325688748,1561,153,0.0779103009559938,TWFE_entity_clustered
+V3_EconTech_and_Total,economic_technology_portfolio_stable,"0.0622***
+(0.0176)",0.0004332600569905,1561,153,0.0692632692007195,TWFE_entity_clustered
+V3_EconTech_and_Total,sdg_index_stable,"0.0112
+(0.0308)",0.7150218101633232,1561,153,0.0692632692007195,TWFE_entity_clustered
+V6_Goals_7_8_9,goal7_score_stable,"0.0209*
+(0.0107)",0.0514867250308472,1561,153,0.127715136546292,TWFE_entity_clustered
+V6_Goals_7_8_9,goal8_score_stable,"0.0339***
+(0.0093)",0.0002872507966498,1561,153,0.127715136546292,TWFE_entity_clustered
+V6_Goals_7_8_9,goal9_score_stable,"0.0101
+(0.0070)",0.1479112933317135,1561,153,0.127715136546292,TWFE_entity_clustered
+V7_EconTech_and_Balance,economic_technology_portfolio_stable,"0.0602***
+(0.0187)",0.0013121408608294,1561,153,0.0664988762542081,TWFE_entity_clustered
+V7_EconTech_and_Balance,sdg_balance_cv_stable,"1.4675
+(1.6964)",0.3871469772845286,1561,153,0.0664988762542081,TWFE_entity_clustered
+V4_Nonoverlapping_Windows,economic_technology_portfolio_stable,"0.0714***
+(0.0163)",1.4756481399702537e-05,571,152,0.0572343612733466,TWFE_entity_clustered
+V5_Cross_Section_2025,economic_technology_portfolio_stable,"0.0502***
+(0.0076)",4.193152582456035e-11,139,139,0.6668514979067177,Cross_section_HC3
+V5_Cross_Section_2025,sdg_index_stable,"0.0082
+(0.0138)",0.5509453358577204,139,139,0.6668514979067177,Cross_section_HC3

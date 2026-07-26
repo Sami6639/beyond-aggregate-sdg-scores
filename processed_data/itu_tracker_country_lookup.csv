@@ -1,0 +1,194 @@
+country,isoCode,flagURL
+Afghanistan,AFG,https://data.un.org/common/flags/afg_flag.png
+Albania,ALB,https://data.un.org/common/flags/alb_flag.png
+Algeria,DZA,https://data.un.org/common/flags/dza_flag.png
+Andorra,AND,https://data.un.org/common/flags/and_flag.png
+Angola,AGO,https://data.un.org/common/flags/ago_flag.png
+Antigua and Barbuda,ATG,https://data.un.org/common/flags/atg_flag.png
+Argentina,ARG,https://data.un.org/common/flags/arg_flag.png
+Armenia,ARM,https://data.un.org/common/flags/arm_flag.png
+Australia,AUS,https://data.un.org/common/flags/aus_flag.png
+Austria,AUT,https://data.un.org/common/flags/aut_flag.png
+Azerbaijan,AZE,https://data.un.org/common/flags/aze_flag.png
+Bahamas,BHS,https://data.un.org/common/flags/bhs_flag.png
+Bahrain,BHR,https://data.un.org/common/flags/bhr_flag.png
+Bangladesh,BGD,https://data.un.org/common/flags/bgd_flag.png
+Barbados,BRB,https://data.un.org/common/flags/brb_flag.png
+Belarus,BLR,https://data.un.org/common/flags/blr_flag.png
+Belgium,BEL,https://data.un.org/common/flags/bel_flag.png
+Belize,BLZ,https://data.un.org/common/flags/blz_flag.png
+Benin,BEN,https://data.un.org/common/flags/ben_flag.png
+Bhutan,BTN,https://data.un.org/common/flags/btn_flag.png
+Bolivia (Plurinational State of),BOL,https://data.un.org/common/flags/bol_flag.png
+Bosnia and Herzegovina,BIH,https://data.un.org/common/flags/bih_flag.png
+Botswana,BWA,https://data.un.org/common/flags/bwa_flag.png
+Brazil,BRA,https://data.un.org/common/flags/bra_flag.png
+Brunei Darussalam,BRN,https://data.un.org/common/flags/brn_flag.png
+Bulgaria,BGR,https://data.un.org/common/flags/bgr_flag.png
+Burkina Faso,BFA,https://data.un.org/common/flags/bfa_flag.png
+Burundi,BDI,https://data.un.org/common/flags/bdi_flag.png
+Cabo Verde,CPV,https://data.un.org/common/flags/cpv_flag.png
+Cambodia,KHM,https://data.un.org/common/flags/khm_flag.png
+Cameroon,CMR,https://data.un.org/common/flags/cmr_flag.png
+Canada,CAN,https://data.un.org/common/flags/can_flag.png
+Central African Rep.,CAF,https://data.un.org/common/flags/caf_flag.png
+Chad,TCD,https://data.un.org/common/flags/tcd_flag.png
+Chile,CHL,https://data.un.org/common/flags/chl_flag.png
+China,CHN,https://data.un.org/common/flags/chn_flag.png
+Colombia,COL,https://data.un.org/common/flags/col_flag.png
+Comoros,COM,https://data.un.org/common/flags/com_flag.png
+Congo (Rep. of the),COG,https://data.un.org/common/flags/cog_flag.png
+Costa Rica,CRI,https://data.un.org/common/flags/cri_flag.png
+Côte d'Ivoire,CIV,https://data.un.org/common/flags/civ_flag.png
+Croatia,HRV,https://data.un.org/common/flags/hrv_flag.png
+Cuba,CUB,https://data.un.org/common/flags/cub_flag.png
+Cyprus,CYP,https://data.un.org/common/flags/cyp_flag.png
+Czech Republic,CZE,https://data.un.org/common/flags/cze_flag.png
+Dem. People's Rep. of Korea,PRK,https://data.un.org/common/flags/prk_flag.png
+Dem. Rep. of the Congo,COD,https://data.un.org/common/flags/cod_flag.png
+Denmark,DNK,https://data.un.org/common/flags/dnk_flag.png
+Djibouti,DJI,https://data.un.org/common/flags/dji_flag.png
+Dominica,DMA,https://data.un.org/common/flags/dma_flag.png
+Dominican Rep.,DOM,https://data.un.org/common/flags/dom_flag.png
+Ecuador,ECU,https://data.un.org/common/flags/ecu_flag.png
+Egypt,EGY,https://data.un.org/common/flags/egy_flag.png
+El Salvador,SLV,https://data.un.org/common/flags/slv_flag.png
+Equatorial Guinea,GNQ,https://data.un.org/common/flags/gnq_flag.png
+Eritrea,ERI,https://data.un.org/common/flags/eri_flag.png
+Estonia,EST,https://data.un.org/common/flags/est_flag.png
+Eswatini,SWZ,https://data.un.org/common/flags/swz_flag.png
+Ethiopia,ETH,https://data.un.org/common/flags/eth_flag.png
+Fiji,FJI,https://data.un.org/common/flags/fji_flag.png
+Finland,FIN,https://data.un.org/common/flags/fin_flag.png
+France,FRA,https://data.un.org/common/flags/fra_flag.png
+Gabon,GAB,https://data.un.org/common/flags/gab_flag.png
+Gambia,GMB,https://data.un.org/common/flags/gmb_flag.png
+Georgia,GEO,https://data.un.org/common/flags/geo_flag.png
+Germany,DEU,https://data.un.org/common/flags/deu_flag.png
+Ghana,GHA,https://data.un.org/common/flags/gha_flag.png
+Greece,GRC,https://data.un.org/common/flags/grc_flag.png
+Grenada,GRD,https://data.un.org/common/flags/grd_flag.png
+Guatemala,GTM,https://data.un.org/common/flags/gtm_flag.png
+Guinea,GIN,https://data.un.org/common/flags/gin_flag.png
+Guinea-Bissau,GNB,https://data.un.org/common/flags/gnb_flag.png
+Guyana,GUY,https://data.un.org/common/flags/guy_flag.png
+Haiti,HTI,https://data.un.org/common/flags/hti_flag.png
+Honduras,HND,https://data.un.org/common/flags/hnd_flag.png
+Hungary,HUN,https://data.un.org/common/flags/hun_flag.png
+Iceland,ISL,https://data.un.org/common/flags/isl_flag.png
+India,IND,https://data.un.org/common/flags/ind_flag.png
+Indonesia,IDN,https://data.un.org/common/flags/idn_flag.png
+Iran (Islamic Republic of),IRN,https://data.un.org/common/flags/irn_flag.png
+Iraq,IRQ,https://data.un.org/common/flags/irq_flag.png
+Ireland,IRL,https://data.un.org/common/flags/irl_flag.png
+Israel,ISR,https://data.un.org/common/flags/isr_flag.png
+Italy,ITA,https://data.un.org/common/flags/ita_flag.png
+Jamaica,JAM,https://data.un.org/common/flags/jam_flag.png
+Japan,JPN,https://data.un.org/common/flags/jpn_flag.png
+Jordan,JOR,https://data.un.org/common/flags/jor_flag.png
+Kazakhstan,KAZ,https://data.un.org/common/flags/kaz_flag.png
+Kenya,KEN,https://data.un.org/common/flags/ken_flag.png
+Kiribati,KIR,https://data.un.org/common/flags/kir_flag.png
+Korea (Rep. of),KOR,https://data.un.org/common/flags/kor_flag.png
+Kuwait,KWT,https://data.un.org/common/flags/kwt_flag.png
+Kyrgyzstan,KGZ,https://data.un.org/common/flags/kgz_flag.png
+Lao P.D.R.,LAO,https://data.un.org/common/flags/lao_flag.png
+Latvia,LVA,https://data.un.org/common/flags/lva_flag.png
+Lebanon,LBN,https://data.un.org/common/flags/lbn_flag.png
+Lesotho,LSO,https://data.un.org/common/flags/lso_flag.png
+Liberia,LBR,https://data.un.org/common/flags/lbr_flag.png
+Libya,LBY,https://data.un.org/common/flags/lby_flag.png
+Liechtenstein,LIE,https://data.un.org/common/flags/lie_flag.png
+Lithuania,LTU,https://data.un.org/common/flags/ltu_flag.png
+Luxembourg,LUX,https://data.un.org/common/flags/lux_flag.png
+Madagascar,MDG,https://data.un.org/common/flags/mdg_flag.png
+Malawi,MWI,https://data.un.org/common/flags/mwi_flag.png
+Malaysia,MYS,https://data.un.org/common/flags/mys_flag.png
+Maldives,MDV,https://data.un.org/common/flags/mdv_flag.png
+Mali,MLI,https://data.un.org/common/flags/mli_flag.png
+Malta,MLT,https://data.un.org/common/flags/mlt_flag.png
+Marshall Islands,MHL,https://data.un.org/common/flags/mhl_flag.png
+Mauritania,MRT,https://data.un.org/common/flags/mrt_flag.png
+Mauritius,MUS,https://data.un.org/common/flags/mus_flag.png
+Mexico,MEX,https://data.un.org/common/flags/mex_flag.png
+Micronesia,FSM,https://data.un.org/common/flags/fsm_flag.png
+Moldova,MDA,https://data.un.org/common/flags/mda_flag.png
+Monaco,MCO,https://data.un.org/common/flags/mco_flag.png
+Mongolia,MNG,https://data.un.org/common/flags/mng_flag.png
+Montenegro,MNE,https://data.un.org/common/flags/mne_flag.png
+Morocco,MAR,https://data.un.org/common/flags/mar_flag.png
+Mozambique,MOZ,https://data.un.org/common/flags/moz_flag.png
+Myanmar,MMR,https://data.un.org/common/flags/mmr_flag.png
+Namibia,NAM,https://data.un.org/common/flags/nam_flag.png
+Nauru,NRU,https://data.un.org/common/flags/nru_flag.png
+Nepal (Republic of),NPL,https://data.un.org/common/flags/npl_flag.png
+Netherlands,NLD,https://data.un.org/common/flags/nld_flag.png
+New Zealand,NZL,https://data.un.org/common/flags/nzl_flag.png
+Nicaragua,NIC,https://data.un.org/common/flags/nic_flag.png
+Niger,NER,https://data.un.org/common/flags/ner_flag.png
+Nigeria,NGA,https://data.un.org/common/flags/nga_flag.png
+North Macedonia,MKD,https://data.un.org/common/flags/mkd_flag.png
+Norway,NOR,https://data.un.org/common/flags/nor_flag.png
+Oman,OMN,https://data.un.org/common/flags/omn_flag.png
+Pakistan,PAK,https://data.un.org/common/flags/pak_flag.png
+Palestine,WBG,https://data.un.org/common/flags/pse_flag.png
+Panama,PAN,https://data.un.org/common/flags/pan_flag.png
+Papua New Guinea,PNG,https://data.un.org/common/flags/png_flag.png
+Paraguay,PRY,https://data.un.org/common/flags/pry_flag.png
+Peru,PER,https://data.un.org/common/flags/per_flag.png
+Philippines,PHL,https://data.un.org/common/flags/phl_flag.png
+Poland,POL,https://data.un.org/common/flags/pol_flag.png
+Portugal,PRT,https://data.un.org/common/flags/prt_flag.png
+Qatar,QAT,https://data.un.org/common/flags/qat_flag.png
+Romania,ROU,https://data.un.org/common/flags/rou_flag.png
+Russian Federation,RUS,https://data.un.org/common/flags/rus_flag.png
+Rwanda,RWA,https://data.un.org/common/flags/rwa_flag.png
+Saint Kitts and Nevis,KNA,https://data.un.org/common/flags/kna_flag.png
+Saint Lucia,LCA,https://data.un.org/common/flags/lca_flag.png
+Saint Vincent and the Grenadines,VCT,https://data.un.org/common/flags/vct_flag.png
+Samoa,WSM,https://data.un.org/common/flags/wsm_flag.png
+San Marino,SMR,https://data.un.org/common/flags/smr_flag.png
+Sao Tome and Principe,STP,https://data.un.org/common/flags/stp_flag.png
+Saudi Arabia,SAU,https://data.un.org/common/flags/sau_flag.png
+Senegal,SEN,https://data.un.org/common/flags/sen_flag.png
+Serbia,SRB,https://data.un.org/common/flags/srb_flag.png
+Seychelles,SYC,https://data.un.org/common/flags/syc_flag.png
+Sierra Leone,SLE,https://data.un.org/common/flags/sle_flag.png
+Singapore,SGP,https://data.un.org/common/flags/sgp_flag.png
+Slovakia,SVK,https://data.un.org/common/flags/svk_flag.png
+Slovenia,SVN,https://data.un.org/common/flags/svn_flag.png
+Solomon Islands,SLB,https://data.un.org/common/flags/slb_flag.png
+Somalia,SOM,https://data.un.org/common/flags/som_flag.png
+South Africa,ZAF,https://data.un.org/common/flags/zaf_flag.png
+South Sudan,SSD,https://data.un.org/common/flags/ssd_flag.png
+Spain,ESP,https://data.un.org/common/flags/esp_flag.png
+Sri Lanka,LKA,https://data.un.org/common/flags/lka_flag.png
+Sudan,SDN,https://data.un.org/common/flags/sdn_flag.png
+Suriname,SUR,https://data.un.org/common/flags/sur_flag.png
+Sweden,SWE,https://data.un.org/common/flags/swe_flag.png
+Switzerland,CHE,https://data.un.org/common/flags/che_flag.png
+Syrian Arab Republic,SYR,https://data.un.org/common/flags/syr_flag.png
+Tajikistan,TJK,https://data.un.org/common/flags/tjk_flag.png
+Tanzania,TZA,https://data.un.org/common/flags/tza_flag.png
+Thailand,THA,https://data.un.org/common/flags/tha_flag.png
+Timor-Leste,TLS,https://data.un.org/common/flags/tls_flag.png
+Togo,TGO,https://data.un.org/common/flags/tgo_flag.png
+Tonga,TON,https://data.un.org/common/flags/ton_flag.png
+Trinidad and Tobago,TTO,https://data.un.org/common/flags/tto_flag.png
+Tunisia,TUN,https://data.un.org/common/flags/tun_flag.png
+Türkiye,TUR,https://data.un.org/common/flags/tur_flag.png
+Turkmenistan,TKM,https://data.un.org/common/flags/tkm_flag.png
+Tuvalu,TUV,https://data.un.org/common/flags/tuv_flag.png
+Uganda,UGA,https://data.un.org/common/flags/uga_flag.png
+Ukraine,UKR,https://data.un.org/common/flags/ukr_flag.png
+United Arab Emirates,ARE,https://data.un.org/common/flags/are_flag.png
+United Kingdom,GBR,https://data.un.org/common/flags/gbr_flag.png
+United States,USA,https://data.un.org/common/flags/usa_flag.png
+Uruguay,URY,https://data.un.org/common/flags/ury_flag.png
+Uzbekistan,UZB,https://data.un.org/common/flags/uzb_flag.png
+Vanuatu,VUT,https://data.un.org/common/flags/vut_flag.png
+Venezuela,VEN,https://data.un.org/common/flags/ven_flag.png
+Viet Nam,VNM,https://data.un.org/common/flags/vnm_flag.png
+Yemen,YEM,https://data.un.org/common/flags/yem_flag.png
+Zambia,ZMB,https://data.un.org/common/flags/zmb_flag.png
+Zimbabwe,ZWE,https://data.un.org/common/flags/zwe_flag.png

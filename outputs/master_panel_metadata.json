@@ -1,0 +1,145 @@
+{
+  "sdr_vintage": 2026,
+  "annual_main_period": "2015-2023",
+  "current_validation_period": "2015-2025",
+  "excluded_from_rebuilt_index": [
+    "n_sdg3_swb"
+  ],
+  "reason_for_exclusion": "Subjective well-being is the dependent variable; including it in the SDG index would create mechanical circularity.",
+  "goal_indicator_map": {
+    "1": [
+      "n_sdg1_wpc",
+      "n_sdg1_lmicpov"
+    ],
+    "2": [
+      "n_sdg2_undernsh",
+      "n_sdg2_stunting",
+      "n_sdg2_wasting",
+      "n_sdg2_mdd",
+      "n_sdg2_obesity",
+      "n_sdg2_trophic",
+      "n_sdg2_crlyld",
+      "n_sdg2_sustagri",
+      "n_sdg2_pestexp"
+    ],
+    "3": [
+      "n_sdg3_matmort",
+      "n_sdg3_neonat",
+      "n_sdg3_u5mort",
+      "n_sdg3_tb",
+      "n_sdg3_hiv",
+      "n_sdg3_ncds",
+      "n_sdg3_pollmort",
+      "n_sdg3_traffic",
+      "n_sdg3_lifee",
+      "n_sdg3_fertility",
+      "n_sdg3_births",
+      "n_sdg3_vac",
+      "n_sdg3_uhc"
+    ],
+    "4": [
+      "n_sdg4_preprim",
+      "n_sdg4_primary",
+      "n_sdg4_second",
+      "n_sdg4_literacy"
+    ],
+    "5": [
+      "n_sdg5_familypl",
+      "n_sdg5_edat",
+      "n_sdg5_lfpr",
+      "n_sdg5_parl"
+    ],
+    "6": [
+      "n_sdg6_water",
+      "n_sdg6_sanita",
+      "n_sdg6_freshwat",
+      "n_sdg6_wastewat",
+      "n_sdg6_scarcew"
+    ],
+    "7": [
+      "n_sdg7_elecac",
+      "n_sdg7_cleanfuel",
+      "n_sdg7_co2twh",
+      "n_sdg7_renewcon"
+    ],
+    "8": [
+      "n_sdg8_adjgrowi",
+      "n_sdg8_slavery",
+      "n_sdg8_accounts",
+      "n_sdg8_unemp",
+      "n_sdg8_rights"
+    ],
+    "9": [
+      "n_sdg9_roads",
+      "n_sdg9_intuse",
+      "n_sdg9_mobuse",
+      "n_sdg9_lpi",
+      "n_sdg9_uni",
+      "n_sdg9_articles",
+      "n_sdg9_rdex",
+      "n_sdg9_patents",
+      "n_sdg9_egov"
+    ],
+    "10": [
+      "n_sdg10_gini",
+      "n_sdg10_palma"
+    ],
+    "11": [
+      "n_sdg11_slums",
+      "n_sdg11_pm25",
+      "n_sdg11_pipedwat",
+      "n_sdg11_transport"
+    ],
+    "12": [
+      "n_sdg12_msw",
+      "n_sdg12_ewaste",
+      "n_sdg12_pollprod",
+      "n_sdg12_pollimp",
+      "n_sdg12_nprod",
+      "n_sdg12_nimport",
+      "n_sdg12_explastic"
+    ],
+    "13": [
+      "n_sdg13_co2gcp",
+      "n_sdg13_ghgimport",
+      "n_sdg13_co2export"
+    ],
+    "14": [
+      "n_sdg14_cpma",
+      "n_sdg14_cleanwat",
+      "n_sdg14_fishstocks",
+      "n_sdg14_trawl",
+      "n_sdg14_discard",
+      "n_sdg14_biomar"
+    ],
+    "15": [
+      "n_sdg15_cpta",
+      "n_sdg15_cpfa",
+      "n_sdg15_redlist",
+      "n_sdg15_forchg",
+      "n_sdg15_impdefor"
+    ],
+    "16": [
+      "n_sdg16_homicides",
+      "n_sdg16_security",
+      "n_sdg16_detain",
+      "n_sdg16_u5reg",
+      "n_sdg16_cpi",
+      "n_sdg16_clabor",
+      "n_sdg16_weaponsexp",
+      "n_sdg16_rsf",
+      "n_sdg16_justice",
+      "n_sdg16_admin",
+      "n_sdg16_exprop"
+    ],
+    "17": [
+      "n_sdg17_govex",
+      "n_sdg17_oda",
+      "n_sdg17_govrev",
+      "n_sdg17_cohaven",
+      "n_sdg17_sprofits",
+      "n_sdg17_statperf",
+      "n_sdg17_multilat"
+    ]
+  }
+}

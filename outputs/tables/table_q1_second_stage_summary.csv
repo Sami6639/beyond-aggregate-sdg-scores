@@ -1,0 +1,9 @@
+﻿diagnostic,range_or_value,support
+Wild-cluster bootstrap,p=0.0030,True
+Leave-one-year-out coefficient range,0.0304 to 0.0473,True
+Leave-one-region-out coefficient range,0.0308 to 0.0452,Sign stable; OECD exclusion yields p=0.0624
+Leave-initial-GDP-tier-out coefficient range,0.0282 to 0.0366,True
+Coverage-threshold coefficient range,0.0365 to 0.0413,True
+Other-SDG measurement coefficient range,0.0357 to 0.0377,True
+Triplet-specific-sample coefficient rank,18/680,True
+Pesaran CD,z=-1.395; p=0.1631,No rejection at 5%; Driscoll–Kraay sensitivity retained.

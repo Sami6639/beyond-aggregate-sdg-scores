@@ -1,0 +1,6 @@
+outcome,controls,observations,countries,treated_countries,cohorts,pretrend_wald_statistic,pretrend_p_value,average_post_effect,average_post_std_error,average_post_p_value,within_r2,indicator_id,policy_name,specification
+happiness,none,3308,112,18,5,4.065464407108936,0.25448137333191867,-0.018567838607306836,0.05538764663607872,0.7374736209534641,0.0029831583589829958,5,Mandatory public consultation before regulatory decisions,unadjusted_stacked_event_study
+happiness,none,1527,69,15,4,5.899141636660095,0.11662164924761198,-0.04052024472471502,0.10006810119644241,0.6855994866292205,0.0029177658543710905,28,Infrastructure sharing mandated,unadjusted_stacked_event_study
+happiness,none,1948,109,10,3,9.098359746302904,0.028011324951626393,0.2645075610236576,0.08733031275976134,0.0024940342591805234,0.012459583727328472,33,Fixed-line number portability,unadjusted_stacked_event_study
+happiness,none,2186,90,21,5,2.3989562506151456,0.4938289459062061,0.08597779174313178,0.08872907596796833,0.33267949921401446,0.0034252792159471523,34,Mobile number portability,unadjusted_stacked_event_study
+happiness,none,481,32,16,4,1.1606139436438605,0.7624653703273617,0.19920555562234882,0.12639972500282035,0.11589285156594038,0.009733533898107494,36,National plan involving broadband,unadjusted_stacked_event_study

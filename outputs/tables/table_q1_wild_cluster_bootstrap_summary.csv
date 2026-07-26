@@ -1,0 +1,2 @@
+﻿replications,seed,weight_distribution,null_imposed,clusters,observed_coefficient,observed_panelols_clustered_t,observed_fast_clustered_t,observed_fast_clustered_se,wild_cluster_bootstrap_p_two_sided,bootstrap_t_p025,bootstrap_t_median,bootstrap_t_p975,observations,countries
+999,20260726,Rademacher,True,139,0.036540703840519405,2.9722648233238256,3.185480153169883,0.011471019150490609,0.003,-2.2250263696658004,-0.03908332498376432,2.0290175734791274,1098,139

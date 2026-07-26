@@ -1,0 +1,2 @@
+﻿test,statistic,p_value_two_sided,countries,country_pairs_used,minimum_pair_years,interpretation
+Pesaran CD residual cross-sectional dependence,-1.3946269280589418,0.16312837043758766,139,8926,3,Diagnostic only; short unbalanced T and year fixed effects limit asymptotic precision.

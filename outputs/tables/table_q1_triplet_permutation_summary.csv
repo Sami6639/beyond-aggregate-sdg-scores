@@ -1,0 +1,7 @@
+﻿diagnostic,value,detail
+Target SDG 7-8-9 estimate,0.042060463874899555,SE=0.013300; t=3.163; p=0.001619; FDR q=0.180925
+Coefficient percentile among all 680 triplets,97.20588235294117,descending rank=20/680
+t-statistic percentile among all 680 triplets,99.55882352941177,descending rank=4/680
+One-sided empirical p vs 679 alternative triplets,0.029411764705882353,Coefficient-based diagnostic; overlapping triplets are dependent
+One-sided empirical p vs 364 disjoint triplets,0.0027397260273972603,"Reference triplets exclude SDGs 7, 8, and 9"
+Fixed common sample observations,991.0,123 countries
